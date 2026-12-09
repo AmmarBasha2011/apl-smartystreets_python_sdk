@@ -1,20 +1,20 @@
 {
-  "name": "smartystreets_python_sdk",
-  "package": "smartystreets_python_sdk",
-  "version": "1.0.0",
-  "title": "مكتبة smartystreets_python_sdk — مكتبة smartystreets_python_sdk للغة APL للغة APL",
-  "description": "مكتبة smartystreets_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة smartystreets_python_sdk.",
-  "entry": "smartystreets_python_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "smartystreets_python_sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "smartystreets_python_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-smartystreets_python_sdk"
+ "name": "smartystreets_python_sdk",
+ "package": "smartystreets_python_sdk",
+ "version": "1.0.0",
+ "title": "مكتبة smartystreets_python_sdk للغة APL",
+ "description": "مكتبة smartystreets_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة smartystreets_python_sdk.",
+ "entry": "smartystreets_python_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "smartystreets_python_sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "smartystreets_python_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-smartystreets_python_sdk"
 }
