@@ -3,7 +3,7 @@
  "package": "smartystreets_python_sdk",
  "version": "1.0.0",
  "title": "مكتبة smartystreets_python_sdk للغة APL",
- "description": "مكتبة smartystreets_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة smartystreets_python_sdk.",
+ "description": "التحقق من العناوين البريدية عبر SmartyStreets بأسماء عربية: الطلبات والحسابات.",
  "entry": "smartystreets_python_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
