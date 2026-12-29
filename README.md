@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة smartystreets_python_sdk للغة APL
 
 مكتبة smartystreets_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `smartystreets_python_sdk`.
